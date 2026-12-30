@@ -18,6 +18,7 @@ Not sure which one fits? This page shows [what a PRD, a spec, a plan.md and CLAU
 
 More templates:
 
+- [AI agent PRD](templates/agent-prd.md), for an agent inside your product: what it may do alone, when it asks, and what it never does ([filled example](examples/agent-prd-bug-triage.md), [what an agent did with and without it](https://planclue.com/en-US/templates/ai-agent-prd))
 - [SaaS PRD](templates/saas-prd.md), with roles, plan limits, failed payments and account deletion ([filled example](https://planclue.com/en-US/templates/saas-prd))
 - [Mobile app requirements](templates/mobile-app-requirements.md), with permissions, offline use and store rules ([filled example](https://planclue.com/en-US/templates/mobile-app-requirements))
 - [Game design document](templates/game-design-document.md) and a [one-page version](templates/game-design-document-one-page.md) ([filled example](https://planclue.com/en-US/templates/game-design-document), [2 prompts](prompts/game-design-document.md))
