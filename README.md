@@ -38,6 +38,10 @@ I want to build [idea in one or two sentences]. Read @PRD.md, which is an empty 
 
 Keep the file in the repository and commit it together with the code. Delete the sections you don't need. If you can describe the change in one sentence and check the result in a few minutes, you don't need any of these files.
 
+## See one used
+
+[spec-driven-development-example](https://github.com/cxfshelter/spec-driven-development-example) takes one feature from a sentence to tested code with `spec.md` and its five prompts. Every answer is there, with a commit per step.
+
 ## What the files in the table have in common
 
 - **Open questions have their own section.** In most of them, each question names the part it affects, and the agent is told to stop and ask before it builds that part.
