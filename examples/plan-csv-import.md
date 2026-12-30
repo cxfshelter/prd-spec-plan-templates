@@ -35,6 +35,7 @@ These are settled. Don't change them without asking.
 ## Open questions
 Stop and ask before a step that depends on one of these.
 - Q1. Files from Excel can use semicolons instead of commas. Do we accept both? Step 1.
+- Q2. Without a screen, an admin has to call the API. Is that enough to end the imports by support? Step 3.
 
 ## Notes
 Write here what turned out differently while building.
