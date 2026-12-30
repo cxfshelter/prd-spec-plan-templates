@@ -14,6 +14,8 @@ A coding agent usually fills the gaps in your request with its own guesses, and 
 | Write testable requirements in three files | [requirements.md](templates/requirements.md), [design.md](templates/design.md), [tasks.md](templates/tasks.md) | [Payment webhooks](examples/payment-webhooks/requirements.md) and its [tasks](examples/payment-webhooks/tasks.md) | [5 prompts](prompts/requirements.md) |
 | Build an app without writing code yourself | [one-page-plan.md](templates/one-page-plan.md) | [Neighborhood sale day](examples/one-page-plan-sale-day.md) | [3 prompts](prompts/one-page-plan.md) |
 
+Not sure which one fits? This page shows [what a PRD, a spec, a plan.md and CLAUDE.md each say about the same feature](https://planclue.com/en-US/templates).
+
 More templates:
 
 - [SaaS PRD](templates/saas-prd.md), with roles, plan limits, failed payments and account deletion ([filled example](https://planclue.com/en-US/templates/saas-prd))
