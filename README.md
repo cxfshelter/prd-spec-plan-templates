@@ -54,7 +54,7 @@ Our free plugin for Claude Code and Codex reads your request and your code, list
 
 ## About
 
-These templates are maintained by [PlanClue](https://planclue.com/en-US). It turns an idea into a requirements tree, a flowchart, a clickable prototype and written rules, and asks about what you haven't decided. You don't need it to use anything here. Longer explanations of each template are on [planclue.com/templates](https://planclue.com/en-US/templates).
+These templates are maintained by [PlanClue](https://planclue.com/en-US). It turns an idea into a requirements tree, a flowchart, a clickable prototype and written rules, and asks about what you haven't decided. You don't need it to use anything here. The longer pages behind the main templates: [PRD.md](https://planclue.com/en-US/templates/claude-code-prd), [spec.md](https://planclue.com/en-US/templates/spec-driven-development), [plan.md](https://planclue.com/en-US/templates/plan-md) and [requirements.md](https://planclue.com/en-US/templates/requirements-md).
 
 You can use, change and share everything in this repository without naming us ([MIT No Attribution](LICENSE)). The companies and numbers in the examples are made up.
 
