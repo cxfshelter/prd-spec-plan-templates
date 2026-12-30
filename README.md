@@ -1,0 +1,61 @@
+# PRD, spec and plan templates for AI coding agents
+
+Markdown templates for the files you give Claude Code, Codex and other coding agents before they write code: `PRD.md`, `spec.md`, `plan.md`, `requirements.md`, `design.md` and `tasks.md`. Most of them come with a filled example, and the main ones with the prompts to use them.
+
+A coding agent usually fills the gaps in your request with its own guesses, and it doesn't always tell you. These templates have a place for what is decided, what is left out, and what nobody has decided yet.
+
+## Which file do I need?
+
+| You want to | Template | Filled example | Prompts |
+| --- | --- | --- | --- |
+| Describe a product or its next version | [PRD.md](templates/PRD.md) | [Refund request board](examples/PRD-refund-board.md) | [4 prompts](prompts/prd.md) |
+| Describe one feature in detail | [spec.md](templates/spec.md) | [Team invitations](examples/spec-team-invitations.md) | [5 prompts](prompts/spec.md) |
+| Plan one change in existing code | [plan.md](templates/plan.md) | [CSV import](examples/plan-csv-import.md) | [4 prompts](prompts/plan.md) |
+| Write testable requirements in three files | [requirements.md](templates/requirements.md), [design.md](templates/design.md), [tasks.md](templates/tasks.md) | [Payment webhooks](examples/payment-webhooks/requirements.md) and its [tasks](examples/payment-webhooks/tasks.md) | [5 prompts](prompts/requirements.md) |
+| Build an app without writing code yourself | [one-page-plan.md](templates/one-page-plan.md) | [Neighborhood sale day](examples/one-page-plan-sale-day.md) | [3 prompts](prompts/one-page-plan.md) |
+
+More templates:
+
+- [SaaS PRD](templates/saas-prd.md), with roles, plan limits, failed payments and account deletion ([filled example](https://planclue.com/en-US/templates/saas-prd))
+- [Mobile app requirements](templates/mobile-app-requirements.md), with permissions, offline use and store rules ([filled example](https://planclue.com/en-US/templates/mobile-app-requirements))
+- [Game design document](templates/game-design-document.md) and a [one-page version](templates/game-design-document-one-page.md) ([filled example](https://planclue.com/en-US/templates/game-design-document), [2 prompts](prompts/game-design-document.md))
+- [Decision record](templates/decision-record.md), with [two](examples/decisions/0012-shared-lists-wait.md) [examples](examples/decisions/0015-shared-lists-go-in.md) and a [decision log](examples/decisions/decision-log.tsv)
+- In other languages: [Lastenheft](templates/de/lastenheft.md) (German), [cahier des charges](templates/fr/cahier-des-charges.md) (French), [要件定義書](templates/ja/requirements-definition.md) (Japanese)
+
+## Use one
+
+Copy the file from GitHub, or download it into your project:
+
+```sh
+curl -O https://raw.githubusercontent.com/cxfshelter/prd-spec-plan-templates/main/templates/PRD.md
+```
+
+Then let the agent help you fill it in, without letting it decide for you:
+
+```text
+I want to build [idea in one or two sentences]. Read @PRD.md, which is an empty template. Interview me one question at a time until you can fill it in. Push back when I add something that could wait. If I don't know an answer, put it in section 8 instead of choosing for me.
+```
+
+Keep the file in the repository and commit it together with the code. Delete the sections you don't need. If you can describe the change in one sentence and check the result in a few minutes, you don't need any of these files.
+
+## What the files in the table have in common
+
+- **Open questions have their own section.** In most of them, each question names the part it affects, and the agent is told to stop and ask before it builds that part.
+- **Left out is written down.** Otherwise an agent may add it because similar products have it.
+- **Everything can be checked.** There is a place to say how you will see that each part works.
+
+## Does it make a difference?
+
+We tried it once, on December 26, 2026, with Claude Code and Claude Sonnet 5.6. From one paragraph about a page for reviewing videos, we listed ten things the paragraph left open. With only the paragraph, the agent decided 7 of the 10 by itself. With a written plan that included our answers, it decided 1 to 3 of them. Each version ran four times. That is one idea and one tool, and the plan was made with PlanClue, not with a template from this repository, so expect other numbers. The paragraph and the results are on [planclue.com](https://planclue.com/en-US).
+
+## If you'd rather answer questions
+
+Our free plugin for Claude Code and Codex reads your request and your code, lists what you left open, and writes the file after one reply. It needs no account. You find it at [cxfshelter/planclue-plugin](https://github.com/cxfshelter/planclue-plugin).
+
+## About
+
+These templates are maintained by [PlanClue](https://planclue.com/en-US). It turns an idea into a requirements tree, a flowchart, a clickable prototype and written rules, and asks about what you haven't decided. You don't need it to use anything here. Longer explanations of each template are on [planclue.com/templates](https://planclue.com/en-US/templates).
+
+You can use, change and share everything in this repository without naming us ([MIT No Attribution](LICENSE)). The companies and numbers in the examples are made up.
+
+Claude Code is a product of Anthropic, and Codex of OpenAI. PlanClue is not affiliated with either of them.

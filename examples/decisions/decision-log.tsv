@@ -1,0 +1,4 @@
+Date	Release	Decision	Reason	Evidence	Revisit when	Status
+2026-09-14	2.0	Leave out shared family lists	Sync loses simultaneous edits	Sync test, Sept 10	New sync loses no edits in the same test	Replaced on 2026-11-02
+2026-09-14	2.0	Add a "send a copy" button	Gives families a workaround in two days	9 support requests	Shared lists ship	Accepted
+2026-11-02	2.1	Add shared family lists	New sync passed the test	Sync test, Oct 30	A lost item is reported	Accepted
