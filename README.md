@@ -41,6 +41,10 @@ I want to build [idea in one or two sentences]. Read @PRD.md, which is an empty 
 
 Keep the file in the repository and commit it together with the code. Delete the sections you don't need. If you can describe the change in one sentence and check the result in a few minutes, you don't need any of these files.
 
+## No template, just a prompt
+
+[Two PRD prompts](prompts/prd-prompt.md) for any AI chat. The first asks you up to 8 questions before it writes. The second writes at once and marks everything it assumed.
+
 ## See one used
 
 [spec-driven-development-example](https://github.com/cxfshelter/spec-driven-development-example) takes one feature from a sentence to tested code with `spec.md` and its five prompts. Every answer is there, with a commit per step.
@@ -53,7 +57,11 @@ Keep the file in the repository and commit it together with the code. Delete the
 
 ## Does it make a difference?
 
-We tried it once, on December 26, 2026, with Claude Code and Claude Sonnet 5.6. From one paragraph about a page for reviewing videos, we listed ten things the paragraph left open. With only the paragraph, the agent decided 7 of the 10 by itself. With a written plan that included our answers, it decided 1 to 3 of them. Each version ran four times. That is one idea and one tool, and the plan was made with PlanClue, not with a template from this repository, so expect other numbers. The paragraph and the results are on [planclue.com](https://planclue.com/en-US).
+We tested two things, each with one idea, so expect other numbers.
+
+**A written plan, on December 26, 2026,** with Claude Code and Claude Sonnet 5.6. From one paragraph about a page for reviewing videos, we listed ten things the paragraph left open. With only the paragraph, the agent decided 7 of the 10 by itself. With a written plan that included our answers, it decided 1 to 3 of them. Each version ran four times. The plan was made with PlanClue, not with a template from this repository. The paragraph and the results are on [planclue.com](https://planclue.com/en-US).
+
+**The two PRD prompts, on December 31, 2026,** with Claude Sonnet 5.6. The idea left ten points open, and each prompt wrote five PRDs. "Write a PRD for this idea" settled 20 of the 50 points without saying so. A longer prompt with ten sections settled 31. Our prompt that marks its assumptions settled 2. The one that asks first settled none silently: our answers covered 35 points, and it listed the other 15. Claude Opus 5.6 did the counting. [The whole test](https://planclue.com/en-US/templates/prd-prompt)
 
 ## If you'd rather answer questions
 
