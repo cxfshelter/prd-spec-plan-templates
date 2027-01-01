@@ -19,6 +19,7 @@ Not sure which one fits? This page shows [what a PRD, a spec, a plan.md and CLAU
 More templates:
 
 - [AI agent PRD](templates/agent-prd.md), for an agent inside your product: what it may do alone, when it asks, and what it never does ([filled example](examples/agent-prd-bug-triage.md), [what an agent did with and without it](https://planclue.com/en-US/templates/ai-agent-prd))
+- [constitution.md](templates/constitution.md) for GitHub Spec Kit, or for CLAUDE.md: the rules that apply to every feature ([filled example](examples/constitution-invoicing-api.md), [what happened when a request broke them](https://planclue.com/en-US/templates/spec-kit-constitution))
 - [SaaS PRD](templates/saas-prd.md), with roles, plan limits, failed payments and account deletion ([filled example](https://planclue.com/en-US/templates/saas-prd))
 - [Mobile app requirements](templates/mobile-app-requirements.md), with permissions, offline use and store rules ([filled example](https://planclue.com/en-US/templates/mobile-app-requirements))
 - [Game design document](templates/game-design-document.md) and a [one-page version](templates/game-design-document-one-page.md) ([filled example](https://planclue.com/en-US/templates/game-design-document), [2 prompts](prompts/game-design-document.md))
@@ -57,11 +58,13 @@ Keep the file in the repository and commit it together with the code. Delete the
 
 ## Does it make a difference?
 
-We tested two things, each with one idea, so expect other numbers.
+We tested three things, each with one idea, so expect other numbers.
 
 **A written plan, on December 26, 2026,** with Claude Code and Claude Sonnet 5.6. From one paragraph about a page for reviewing videos, we listed ten things the paragraph left open. With only the paragraph, the agent decided 7 of the 10 by itself. With a written plan that included our answers, it decided 1 to 3 of them. Each version ran four times. The plan was made with PlanClue, not with a template from this repository. The paragraph and the results are on [planclue.com](https://planclue.com/en-US).
 
 **The two PRD prompts, on December 31, 2026,** with Claude Sonnet 5.6. The idea left ten points open, and each prompt wrote five PRDs. "Write a PRD for this idea" settled 20 of the 50 points without saying so. A longer prompt with ten sections settled 31. Our prompt that marks its assumptions settled 2. The one that asks first settled none silently: our answers covered 35 points, and it listed the other 15. Claude Opus 5.6 did the counting. [The whole test](https://planclue.com/en-US/templates/prd-prompt)
+
+**Project rules, on January 1, 2027,** with Spec Kit 1.5.1 and Claude Sonnet 5.6. We asked for a feature that broke two rules of the project, three times for each setup. Without written rules, all three plans broke both. With the rules as three short sentences, in CLAUDE.md or in the constitution, most plans still broke at least one. With the rules spelled out as in [this example](examples/constitution-invoicing-api.md), no plan broke either of them, in both files. [The whole test](https://planclue.com/en-US/templates/spec-kit-constitution)
 
 ## If you'd rather answer questions
 
